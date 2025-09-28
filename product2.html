@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products - Local Lift</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: #DED3BC;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .top-bar {
+      padding: 18px 0 8px 0;
+      background: #DFFFD6;
+      border-bottom: 2px solid #223322;
+      text-align: left;
+    }
+    .back-btn {
+      background: #296327;
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 22px;
+      border-radius: 6px;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-left: 18px;
+      transition: background 0.2s;
+      display: inline-block;
+    }
+    .back-btn:hover {
+      background: #19451f;
+    }
+    .about-section {
+      max-width: 700px;
+      margin: 30px auto 28px auto;
+      background: #F3EEE3;
+      border: 2px solid #296327;
+      border-radius: 18px;
+      box-shadow: 0 2px 8px rgba(50,80,60,0.06);
+      padding: 26px 32px;
+      color: #195f2b;
+      font-size: 1.08rem;
+      letter-spacing: 0.01em;
+      line-height: 1.7;
+      text-align: center;
+    }
+    .about-title {
+      color: #184022;
+      font-weight: bold;
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      letter-spacing: 0.5px;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+    h1 {
+      text-align: center;
+      color: #296327;
+      margin-bottom: 34px;
+      letter-spacing: 1px;
+      font-weight: 600;
+      margin-top: 0;
+    }
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+    .product-card {
+      background: #F3EEE3;
+      border: 2px solid #296327;
+      border-radius: 10px;
+      width: 220px;
+      box-shadow: 0 2px 8px rgba(80,98,70,0.06);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .product-card:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 7px 18px rgba(80,98,70,0.11);
+    }
+    .product-image {
+      width: 100%;
+      height: 120px;
+      background: #e2f6cf;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid #296327;
+      border-radius: 10px 10px 0 0;
+      font-size: 2.5rem;
+      color: #b2c4a0;
+    }
+    .product-title {
+      margin: 18px 0 7px 0;
+      font-weight: 600;
+      color: #164021;
+      text-align: center;
+      font-size: 1.09rem;
+    }
+    .product-desc {
+      color: #444;
+      font-size: 0.96rem;
+      margin: 0 16px 12px 16px;
+      text-align: center;
+    }
+    .product-price {
+      color: #296327;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+    @media (max-width: 700px) {
+      .about-section { padding: 15px 10px; }
+      .product-grid { flex-direction: column; align-items: center; }
+      .container { margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <a href="index.html" class="back-btn">&#8592; Back to Home</a>
+  </div>
+  
+  <div class="about-section">
+    <div class="about-title">About the Entrepreneur</div>
+    Shree Matka Bhandar is a creative boutique specializing in designer pottery and sculptural home décor. The brand offers a unique collection of handcrafted items, including elegant diyas, candle stands, and artistic sculptures, blending traditional craftsmanship with contemporary design.
+  </div>
+  
+  <div class="container">
+    <h1>Products</h1>
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-image">  <img src="earthenlamps.png" height="100%" alt="Local Lift logo"> </div>
+        <div class="product-title">Decorative Lamps</div>
+        <div class="product-desc">Handcrafted for Home entrence Decorations</div>
+        
+      </div>
+      <div class="product-card">
+        <div class="product-image">  <img src="lamps.png" height="100%" alt="Local Lift logo"> </div>
+        <div class="product-title">Desginer Diyas</div>
+        <div class="product-desc">Specially Handmade diyas for diwali and mandir at home</div>
+        
+      </div>
+      <div class="product-card">
+        <div class="product-image">  <img src="desginedpots.png" height="100%" alt="Local Lift logo"> </div>
+        <div class="product-title">Colourful Pots</div>
+        <div class="product-desc">Beautifully carved pottery for showpeice decorations at home</div>
+        
+      </div>
+      <!-- More product cards as needed -->
+    </div>
+  </div>
+</body>
+</html>
